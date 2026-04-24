@@ -1,0 +1,50 @@
+{
+  "generatedAt": "2026-03-10T14:30:00+03:00",
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Маршруты minimal API",
+      "topic": "ASP.NET Core",
+      "difficulty": 4,
+      "isArchived": false
+    },
+    {
+      "id": 2,
+      "title": "DI контейнер в .NET",
+      "topic": "Frameworks",
+      "difficulty": 6,
+      "isArchived": false
+    },
+    {
+      "id": 3,
+      "title": "Swagger и контракт",
+      "topic": "",
+      "difficulty": 3,
+      "isArchived": false
+    },
+    {
+      "id": 4,
+      "title": "",
+      "topic": "Routing",
+      "difficulty": 12,
+      "isArchived": true
+    }
+  ],
+  "findings": [
+    {
+      "taskId": 3,
+      "rule": "TopicRequired",
+      "message": "Тема задачи не должна быть пустой."
+    },
+    {
+      "taskId": 4,
+      "rule": "TitleRequired",
+      "message": "Заголовок задачи не должен быть пустым."
+    },
+    {
+      "taskId": 4,
+      "rule": "DifficultyRange",
+      "message": "Сложность должна быть в диапазоне от 1 до 10."
+    }
+  ]
+}

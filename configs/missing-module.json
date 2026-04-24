@@ -1,0 +1,10 @@
+{
+  "ModulesPath": "artifacts/modules",
+  "OutputPath": "artifacts/output",
+  "EnabledModules": [
+    "Catalog.Core",
+    "Catalog.Validation",
+    "Catalog.Missing"
+  ],
+  "SeedTasks": []
+}

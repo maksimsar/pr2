@@ -1,0 +1,9 @@
+{
+  "ModulesPath": "artifacts/modules",
+  "OutputPath": "artifacts/output",
+  "EnabledModules": [
+    "Catalog.CycleA",
+    "Catalog.CycleB"
+  ],
+  "SeedTasks": []
+}

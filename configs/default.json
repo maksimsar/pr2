@@ -1,0 +1,45 @@
+{
+  "ModulesPath": "artifacts/modules",
+  "OutputPath": "artifacts/output",
+  "EnabledModules": [
+    "Catalog.Core",
+    "Catalog.Logging",
+    "Catalog.Validation",
+    "Catalog.Export",
+    "Catalog.Report"
+  ],
+  "SeedTasks": [
+    {
+      "Id": 1,
+      "Title": "Маршруты minimal API",
+      "Topic": "ASP.NET Core",
+      "Difficulty": 4,
+      "IsArchived": false
+    },
+    {
+      "Id": 2,
+      "Title": "DI контейнер в .NET",
+      "Topic": "Frameworks",
+      "Difficulty": 6,
+      "IsArchived": false
+    },
+    {
+      "Id": 3,
+      "Title": "Swagger и контракт",
+      "Topic": "",
+      "Difficulty": 3,
+      "IsArchived": false
+    },
+    {
+      "Id": 4,
+      "Title": "",
+      "Topic": "Routing",
+      "Difficulty": 12,
+      "IsArchived": true
+    }
+  ],
+  "Validation": {
+    "MinDifficulty": 1,
+    "MaxDifficulty": 10
+  }
+}
